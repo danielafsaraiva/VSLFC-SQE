@@ -1,4 +1,4 @@
-Scene,Coding Method,QP,Target Bitrate,BPP,Key
+Scene,Coding Method,QP,Target Bitrate,BPP,Rate
 Bicycle,VVC3x3,24,0.118,0.123455810546875,R1
 Bicycle,VVC3x3,19,0.236,0.236578369140625,R2
 Bicycle,VVC3x3,14,0.472,0.470206298828125,R3
